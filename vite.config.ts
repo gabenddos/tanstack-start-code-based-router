@@ -14,7 +14,7 @@ const config = defineConfig({
     tanstackStart({
       router: {
         enableRouteGeneration: false,
-        generatedRouteTree: "./routeTree.tsx",
+        generatedRouteTree: "./routeTree.ts",
       }
     }),
     viteReact({
